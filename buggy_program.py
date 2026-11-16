@@ -1,6 +1,9 @@
 # buggy_program.py — Contains 4 bugs. Find and fix them all.
 
 def calculate_stats(numbers):
+        # Reject empty input before calculating the average.
+    if not numbers:
+        raise ValueError("The numbers list cannot be empty.")
     total = sum(numbers)
     count = len(numbers)
     average = total / count
